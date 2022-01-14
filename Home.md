@@ -1,4 +1,4 @@
-<img src="CarpenPi_1.png" width="200px"> 
+<img src="https://github.com/CarpenPi/CarpenPi.github.io/blob/main/images/CarpenPi_1.png" width="200px"> 
 
 # About CarpenPi
 
