@@ -1,3 +1,3 @@
 # Network diagram
 
-![Pi network diagram](pi-network.png)
+![Pi network diagram](https://github.com/CarpenPi/CarpenPi.github.io/blob/main/images/pi-network.png)
